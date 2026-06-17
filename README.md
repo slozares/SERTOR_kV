@@ -167,7 +167,7 @@ SERTOR_kV is a clinical decision support tool. **It does not replace clinical ju
 Department of Medical Physics, Hospital Universitario Miguel Servet, Zaragoza, Spain
 Department of Radiology and Public Health, University of Zaragoza, Spain
 
-📧 sergio.lozares@salud.aragon.es
+📧 slozares@salud.aragon.es
 🆔 ORCID: [0000-0002-1530-5662](https://orcid.org/0000-0002-1530-5662)
 
 ---
@@ -207,4 +207,4 @@ Se ejecuta en cualquier navegador moderno sin instalación. Los datos del pacien
 
 Para empezar: abre `src/es/kv_rt_planner_v5.html` con doble clic en tu navegador.
 
-Contacto: sergio.lozares@salud.aragon.es
+Contacto: slozares@salud.aragon.es
