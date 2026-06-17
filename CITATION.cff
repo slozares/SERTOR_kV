@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software (Zenodo) and the accompanying manuscript (JACMP)."
+title: "SERTOR_kV: an open-source clinical decision support tool for kilovoltage radiotherapy of non-melanoma skin cancer"
+abstract: >-
+  SERTOR_kV is a self-executable HTML5/JavaScript clinical decision support tool
+  for kilovoltage radiotherapy of non-melanoma skin cancer. It integrates a
+  real-time linear-quadratic radiobiological engine (BED, EQD2, TCP, NTCP), an
+  evidence-weighted recommender over 48 indexed clinical references, automated
+  GEC-ESTRO/ESMO compliance checks, and an optional multimodal LLM dermatoscopic
+  image-analysis module with few-shot learning over the local case library.
+  The application runs in any modern browser without installation; patient data
+  are persisted exclusively in the browser's localStorage.
+authors:
+  - family-names: Lozares-Cordero
+    given-names: Sergio
+    affiliation: "Department of Medical Physics, Hospital Universitario Miguel Servet, Zaragoza, Spain"
+    orcid: "https://orcid.org/0000-0002-1530-5662"
+    email: sergio.lozares@salud.aragon.es
+version: "1.1.1"
+date-released: "2026-06-10"
+license: MIT
+repository-code: "https://github.com/slozares/SERTOR_kV"  # UPDATE WITH REAL URL
+url: "https://github.com/slozares/SERTOR_kV"
+doi: "10.5281/zenodo.XXXXXXX"  # UPDATE AFTER ZENODO DEPOSIT
+type: software
+keywords:
+  - non-melanoma skin cancer
+  - NMSC
+  - kilovoltage radiotherapy
+  - clinical decision support
+  - linear-quadratic model
+  - BED
+  - EQD2
+  - open-source
+  - medical physics
+  - radiation oncology
+  - GEC-ESTRO
+preferred-citation:
+  type: article
+  title: "SERTOR_kV: an open-source clinical decision support tool for kilovoltage radiotherapy of non-melanoma skin cancer"
+  authors:
+    - family-names: Lozares-Cordero
+      given-names: Sergio
+      affiliation: "Department of Medical Physics, Hospital Universitario Miguel Servet, Zaragoza, Spain"
+      orcid: "https://orcid.org/0000-0002-1530-5662"
+  journal: "Journal of Applied Clinical Medical Physics"
+  year: 2026
+  publisher:
+    name: "Wiley on behalf of American Association of Physicists in Medicine"
+  notes: "Submitted for peer review. DOI will be updated upon publication."

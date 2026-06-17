@@ -1,0 +1,21 @@
+﻿AR;sexo;edad;histologia;localizacion;morfologia;grado;diam_mm;prof_mm;notas;outcome;filename;fecha;INTENCION;dosis_fx;dosis_total
+AR00001A;M;78;CBC_NOD;NARIZ_DORSO;circular;G1;18;2;Lesion nodular perlacea bordes definidos, telangiectasias visibles;RC;;2024-03-15;RADICAL;8.0;24.0
+AR00002B;F;82;CBC_SUP;MEJILLA_D;irregular_flat;G1;22;1;Placa eritemato-escamosa de crecimiento lento, bordes irregulares;RC;;2024-04-02;RADICAL;4.0;44.0
+AR00003C;M;71;CBC_INF;NARIZ_ALA_D;irregular_3d;G2;15;6;Lesion infiltrativa, ulceracion central, bordes mal definidos;RP;;2024-04-18;RADICAL;3.0;60.0
+AR00004D;F;89;CBC_NOD;PARPADO_INF_D;circular;G1;12;2;Lesion periocular, protector plomado intraocular utilizado;RC;;2024-05-04;RADICAL;2.5;50.0
+AR00005E;M;65;CEC_MOD;OREJA_D;irregular_3d;G2;28;5;CEC moderadamente diferenciado, sobre cartilago, infiltrante;RC;;2024-05-20;RADICAL;3.0;60.0
+AR00006F;F;76;CBC_NOD;FRENTE_CENTRAL;circular;G1;8;2;Lesion pequenya central frontal, paciente con marcapasos;RC;;2024-06-08;RADICAL;4.0;44.0
+AR00007G;M;84;CEC_INV;LABIO_INF_CENTRAL;irregular_3d;G2;20;4;CEC invasivo labio inferior, no candidato a cirugia;RC;;2024-06-22;RADICAL;3.0;60.0
+AR00008H;M;79;CBC_NOD;NARIZ_PUNTA;circular;G1;10;3;Lesion en punta nasal, dificultad quirurgica por localizacion;RC;;2024-07-10;RADICAL;8.0;24.0
+AR00009I;F;73;CBC_SUP;TORAX_ANT;irregular_flat;G1;35;1;Lesion superficial extensa, tronco, paciente joven preocupada por estetica;RP;;2024-07-28;RADICAL;3.0;54.0
+AR00010J;M;88;CBC_ESC;NARIZ_DORSO;irregular_flat;G2;14;4;Esclerosante/morfeiforme, planos profundos, alto riesgo recidiva;Recidiva;;2024-08-12;RADICAL;4.0;44.0
+AR00011K;F;81;CEC_HIG;MEJILLA_I;circular;G1;16;3;CEC bien diferenciado mejilla izq, anciana fragil;RC;;2024-08-29;RADICAL;4.0;44.0
+AR00012L;M;92;CBC_NOD;SCALP_VERTEX;irregular_3d;G1;25;5;Lesion cuero cabelludo, paciente nonagenario, RT paliativa intencion control;Pendiente;;2024-09-14;PALIATIVA;4.0;20.0
+AR00013M;F;68;CEC;CANTO_INT_D;irregular_flat;G1;6;1;Bowen canto interno, lesion pequenya, paciente joven;RC;;2024-09-30;RADICAL;2.0;50.0
+AR00014N;M;75;CBC_NOD;OREJA_I;circular;G1;11;2;Lesion en helix izquierdo, sobre cartilago, evitar bolus rigido;RC;;2024-10-15;RADICAL;8.0;24.0
+AR00015O;F;85;CBC_INF;NASOGENIANO_D;irregular_3d;G2;19;5;Infiltrativo surco nasogeniano, profundo, margenes amplios;RP;;2024-11-02;RADICAL;3.0;60.0
+AR00016P;M;70;CEC_POO;SIEN_D;irregular_3d;G3;30;7;CEC pobremente diferenciado, ulcerado, alto riesgo, post cirugia margen afecto;RC;;2024-11-18;ADYUVANTE;3.0;60.0
+AR00017Q;F;80;CBC_NOD;PARPADO_SUP_I;circular;G1;9;2;Parpado superior izq, lesion pequenya, protector ocular utilizado;RC;;2024-12-04;RADICAL;2.5;50.0
+AR00018R;M;67;CBC_PIG;MEJILLA_D;circular;G1;13;2;CB pigmentado, diagnostico diferencial con melanoma, biopsia confirmatoria;RC;;2024-12-20;RADICAL;4.0;44.0
+AR00019S;F;77;CBC_NOD;FRENTE_D;circular;G1;17;3;Lesion lateral derecha frente, paciente activa, prefiere fraccionamiento corto;RC;;2025-01-08;RADICAL;8.0;24.0
+AR00020T;M;86;CEC_MOD;LABIO_INF_D;irregular_flat;G2;24;3;CEC moderado labio inferior derecho, comorbilidad cardiaca, no quirurgico;Pendiente;;2025-01-25;RADICAL;3.0;60.0
