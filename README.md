@@ -5,7 +5,7 @@
 An open-source clinical decision support tool for kilovoltage (kV) radiotherapy of non-melanoma skin cancer.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.207318912.svg)](https://doi.org/10.5281/zenodo.207318912)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20731891.svg)](https://doi.org/10.5281/zenodo.20731891)
 [![Status](https://img.shields.io/badge/status-stable-green.svg)]()
 [![JACMP](https://img.shields.io/badge/manuscript-submitted-orange.svg)](https://aapm.onlinelibrary.wiley.com/journal/15269914)
 
