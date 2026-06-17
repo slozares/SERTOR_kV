@@ -195,7 +195,7 @@ Please open an issue before submitting major changes.
 
 ## 📋 Acknowledgements
 
-The author thanks the Department of Radiation Oncology of the Hospital Universitario Miguel Servet for clinical input during prototyping, and the Spanish Society of Medical Physics (SEFM) and the Brachytherapy Group of the Spanish Society of Radiation Oncology (GEB-SEOR) for methodological discussions.
+The author thanks the Department of Physics and Radiation Safety and Department of Radiation Oncology of the Hospital Universitario Miguel Servet in Zaragoza (Spain) for clinical input during prototyping.
 
 ---
 
